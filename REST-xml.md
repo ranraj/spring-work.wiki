@@ -2,7 +2,7 @@ Rest xml response has been implemented
 Need to create model with xml elements annotation to publish the xml.
 Taken xml model classes from XMLParser project. Refer below,
 
-[SimpleXMLToObject](XMLParser project)
+[SimpleXMLToObject](XMLParser)
 
 Renamed the ObjectFactory class to OrderFactory.
 
