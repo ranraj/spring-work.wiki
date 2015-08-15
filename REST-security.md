@@ -5,4 +5,4 @@ Secured order api
 
 import securityContext.xml in applicationContext.xml using import tag
 
-dependency : spring-security-web , spring-security-config
+dependency : spring-security-web , spring-security-config , spring-security-core
