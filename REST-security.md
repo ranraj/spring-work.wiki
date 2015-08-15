@@ -1,6 +1,7 @@
 Add securityContext.xml
 
 Default login page for authentication (auto-config="true")
+
 Individual url pattern used to restrict access using use-expressions="true" and intercept-url
 
 Secured order api
