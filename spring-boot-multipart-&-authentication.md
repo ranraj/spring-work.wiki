@@ -9,22 +9,23 @@ Do maven spring boot run by executing following command,
 Pre-Condition : Install advance postman client
 
 How to Test?
-
-##Authenticate the api before accessing the api , refer below screen shot. 
+**Api authendication**
+Authenticate the api before accessing the api , refer below screen shot. 
 ![](http://ranraj.github.io/images/wiki/spring-boot_spring_fire/1_auth.png)
 
-Check the headers parameter
-##No Header parameter required. The one available is auto populated from the basic authentication
+**Check the headers parameter**
+No Header parameter required. The one available is auto populated from the basic authentication
 ![](http://ranraj.github.io/images/wiki/spring-boot_spring_fire/2_no_headers.png)
 
-##Upload document
+**Upload document**
 Parameter file and desc must be passed to access the api
 ![](http://ranraj.github.io/images/wiki/spring-boot_spring_fire/Uploading_doc.png)
 
 Document has been uploaded message indict the successful status message.
 
-##Verify the uploaded file saved in the server location
+**Verification**
+Test the uploaded file saved in the server location
 ![](http://ranraj.github.io/images/wiki/spring-boot_spring_fire/uploaded_to_server_location.png)
 
-##Upload PDF to test different file format![](http://ranraj.github.io/images/wiki/spring-boot_spring_fire/PDF_upload.png)
+Upload PDF to test different file format![](http://ranraj.github.io/images/wiki/spring-boot_spring_fire/PDF_upload.png)
 
