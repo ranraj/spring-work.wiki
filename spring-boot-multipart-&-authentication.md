@@ -9,7 +9,9 @@ Do maven spring boot run by executing following command,
 Pre-Condition : Install advance postman client
 
 How to Test?
+
 **Api authendication**
+
 Authenticate the api before accessing the api , refer below screen shot. 
 ![](http://ranraj.github.io/images/wiki/spring-boot_spring_fire/1_auth.png)
 
