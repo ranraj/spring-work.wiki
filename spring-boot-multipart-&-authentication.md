@@ -1,8 +1,8 @@
 Repo: https://github.com/ranraj/spring-work 
-Branch: REL-boot-impl
+Branch: REL-thym-impl
 
 Checkout the code from the above repo and switch to the specified branch (REL-boot-impl)
-
+ `git checkout REL-thym-impl`
 Do maven spring boot run by executing following command,
 `mvn spring-boot:run`
 
